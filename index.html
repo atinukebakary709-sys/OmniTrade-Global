@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B2545">
+  <meta name="description" content="OmniTrade Global organise vos importations depuis la Chine, Dubaï et la Turquie vers le Bénin et tous les pays d’Afrique.">
+  <title>OmniTrade Global | Transport international en Afrique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/route-globe.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="OmniTrade Global, accueil">
+        <img class="brand-icon" src="assets/images/omnitrade-globe-mark.png" alt="">
+        <span class="brand-name">OmniTrade <span>Global</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="navigation" aria-label="Navigation principale">
+        <a href="index.html" aria-current="page">Accueil</a>
+        <a href="corridors.html">Nos corridors</a>
+        <a href="services.html">Services</a>
+        <a href="processus.html">Comment ça marche</a>
+        <a href="devis.html">Contact</a>
+        <a class="button button-small button-orange nav-cta" href="devis.html">Demander un devis <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero home-hero" style="--hero-photo: url('https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&amp;fit=crop&amp;w=1800&amp;q=85')">
+      <div class="container home-hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> Logistique internationale · Cotonou</p>
+          <h1>Importez depuis la Chine, Dubaï et la Turquie <span>en toute sérénité.</span></h1>
+          <p class="hero-lead">Votre partenaire logistique basé à Cotonou pour vos expéditions depuis la Chine, Dubaï et la Turquie vers le Bénin et tous les pays d’Afrique.</p>
+          <div class="hero-actions">
+            <a class="button button-orange" href="devis.html">Obtenir un devis <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+            <a class="button button-outline" href="https://wa.me/2290154408539" data-whatsapp target="_blank" rel="noopener noreferrer"><i data-lucide="message-circle" aria-hidden="true"></i> Nous écrire sur WhatsApp</a>
+          </div>
+          <div class="hero-points">
+            <span><i data-lucide="circle-check" aria-hidden="true"></i> Délais maîtrisés</span>
+            <span><i data-lucide="circle-check" aria-hidden="true"></i> Suivi transparent</span>
+            <span><i data-lucide="circle-check" aria-hidden="true"></i> Dédouanement inclus*</span>
+            <span><i data-lucide="map-pin" aria-hidden="true"></i> Livraison dans toute l’Afrique</span>
+          </div>
+          <p class="hero-disclaimer">* Selon le périmètre défini au devis ; droits, taxes et autres débours sont précisés séparément.</p>
+        </div>
+        <div class="hero-art" role="img" aria-label="Conteneurs de marchandises et corridors d’expédition vers l’Afrique">
+          <div class="hero-photo-card">
+            <img src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="" fetchpriority="high">
+            <span class="hero-photo-label">Connecter vos fournisseurs aux marchés africains</span>
+          </div>
+          <div class="route-panel">
+            <div class="route-panel-head"><span>RÉSEAU OMNITRADE</span><strong>Trois corridors. Une destination.</strong></div>
+            <div class="globe-stage" role="img" aria-label="Globe 3D interactif montrant l’Afrique, Cotonou et les corridors depuis la Chine, Dubaï et la Turquie">
+              <svg class="globe-fallback" viewBox="0 0 430 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <defs>
+                  <radialGradient id="fallback-globe-fill" cx="38%" cy="32%">
+                    <stop offset="0" stop-color="#194764"/>
+                    <stop offset="1" stop-color="#081824"/>
+                  </radialGradient>
+                  <clipPath id="fallback-globe-clip"><circle cx="215" cy="125" r="108"/></clipPath>
+                </defs>
+                <circle cx="215" cy="125" r="108" fill="url(#fallback-globe-fill)"/>
+                <g clip-path="url(#fallback-globe-clip)">
+                  <g class="fallback-graticule">
+                    <ellipse cx="215" cy="125" rx="74" ry="108"/>
+                    <ellipse cx="215" cy="125" rx="35" ry="108"/>
+                    <path d="M107 125h216M122 88h186M122 162h186M151 52h128M151 198h128"/>
+                  </g>
+                  <path class="fallback-land" d="M100 78 128 59 159 56 177 68 195 72 211 84 225 86 237 78 260 79 277 72 304 79 332 91 347 108 335 121 316 115 297 124 278 119 262 127 252 143 240 139 231 120 211 112 197 119 180 109 160 113 145 104 124 110 107 99Z"/>
+                  <path class="fallback-land" d="M166 64 181 59 194 65 201 78 196 89 184 90 177 81Z"/>
+                  <path class="fallback-land fallback-africa" d="M190 91 206 82 223 87 237 97 248 112 245 128 237 142 233 162 222 183 211 197 201 186 197 168 189 151 184 132 185 112Z"/>
+                  <path class="fallback-land" d="m88 74 18-10 14 2 9 10 15 3 8 11-8 9-17-3-7 12-15 1-4-12-13-1-8-11Z"/>
+                  <path class="fallback-land" d="m114 118 16 2 12 12 7 17-4 20-8 22-8 16-7-14-2-18-8-15-4-20Z"/>
+                  <path class="fallback-land" d="m295 174 20-7 20 6 8 12-11 12-20-1-14-8Z"/>
+                  <path class="fallback-country fallback-china" d="m294 83 21-4 20 8 13 12-7 10-18-2-12 7-18-5-12-11Z"/>
+                  <path class="fallback-country fallback-turkey" d="m258 100 13-3 10 5-5 7-15 1-7-4Z"/>
+                  <path class="fallback-country fallback-uae" d="m279 119 7-2 5 4-5 4-7-2Z"/>
+                  <path class="fallback-route fallback-route-china" d="M326 93Q278 85 219 126"/>
+                  <path class="fallback-route fallback-route-dubai" d="M286 121Q255 112 219 126"/>
+                  <path class="fallback-route fallback-route-turkey" d="M267 103Q242 103 219 126"/>
+                  <circle class="fallback-hub" cx="326" cy="93" r="4"/>
+                  <circle class="fallback-hub" cx="286" cy="121" r="4"/>
+                  <circle class="fallback-hub" cx="267" cy="103" r="4"/>
+                  <circle class="fallback-arrival" cx="219" cy="126" r="6"/>
+                </g>
+                <circle class="fallback-globe-outline" cx="215" cy="125" r="108"/>
+              </svg>
+              <div class="globe-webgl" aria-hidden="true" hidden></div>
+            </div>
+            <div class="route-labels" role="group" aria-label="Sélectionner un hub ou un corridor">
+              <button type="button" data-globe-hub="china" aria-label="Chine vers Cotonou" aria-pressed="false">CHINE</button>
+              <button type="button" data-globe-hub="dubai" aria-label="Dubaï, Émirats arabes unis vers Cotonou" aria-pressed="false">DUBAÏ</button>
+              <button type="button" data-globe-hub="turkey" aria-label="Turquie vers Cotonou" aria-pressed="false">TURQUIE</button>
+              <button type="button" data-globe-hub="cotonou" aria-label="Cotonou, Bénin, destination des trois corridors" aria-pressed="false">COTONOU</button>
+            </div>
+            <p class="globe-tooltip" data-globe-tooltip role="status" aria-live="polite">Survolez un point du globe ou choisissez un corridor.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee-band" aria-label="Corridors et services OmniTrade Global">
+      <p class="marquee-accessible">Chine vers Cotonou ; Dubaï vers Cotonou ; Turquie vers Cotonou ; fret maritime LCL et FCL ; fret aérien ; groupage ; dédouanement accompagné ; suivi transparent.</p>
+      <div class="marquee-viewport" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>Chine <b>→</b> Cotonou</span><i class="marquee-dot"></i>
+            <span>Dubaï <b>→</b> Cotonou</span><i class="marquee-dot"></i>
+            <span>Turquie <b>→</b> Cotonou</span><i class="marquee-dot"></i>
+            <span>Fret maritime LCL &amp; FCL</span><i class="marquee-dot"></i>
+            <span>Fret aérien</span><i class="marquee-dot"></i>
+            <span>Groupage</span><i class="marquee-dot"></i>
+            <span>Dédouanement accompagné</span><i class="marquee-dot"></i>
+            <span>Suivi transparent</span><i class="marquee-dot"></i>
+          </div>
+          <div class="marquee-group">
+            <span>Chine <b>→</b> Cotonou</span><i class="marquee-dot"></i>
+            <span>Dubaï <b>→</b> Cotonou</span><i class="marquee-dot"></i>
+            <span>Turquie <b>→</b> Cotonou</span><i class="marquee-dot"></i>
+            <span>Fret maritime LCL &amp; FCL</span><i class="marquee-dot"></i>
+            <span>Fret aérien</span><i class="marquee-dot"></i>
+            <span>Groupage</span><i class="marquee-dot"></i>
+            <span>Dédouanement accompagné</span><i class="marquee-dot"></i>
+            <span>Suivi transparent</span><i class="marquee-dot"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-bar" aria-label="Nos engagements">
+      <div class="container trust-grid">
+        <span><i data-lucide="boxes" aria-hidden="true"></i> Groupage flexible</span>
+        <span><i data-lucide="scan-eye" aria-hidden="true"></i> Suivi de vos colis</span>
+        <span><i data-lucide="file-check-2" aria-hidden="true"></i> Transit accompagné</span>
+        <span><i data-lucide="headset" aria-hidden="true"></i> Interlocuteur dédié</span>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Nos routes commerciales</p>
+          <h2>Trois corridors pour <span>vos ambitions.</span></h2>
+          <p>Depuis notre base au Bénin, nous coordonnons vos expéditions et la livraison vers les destinations de tous les pays d’Afrique.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card corridor-card">
+            <span class="country-flag" aria-hidden="true">🇨🇳</span><span class="card-kicker">Asie de l’Est</span>
+            <h3>Chine → Bénin</h3><p>Groupage, conteneur complet, fret aérien et appui pour organiser les achats fournisseurs.</p>
+            <div class="tag-list"><span class="tag">Guangzhou</span><span class="tag">Yiwu</span><span class="tag">Shenzhen</span></div>
+            <a class="card-link" href="corridors.html#chine">Découvrir le corridor <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+          </article>
+          <article class="card corridor-card">
+            <span class="country-flag" aria-hidden="true">🇦🇪</span><span class="card-kicker">Émirats Arabes Unis</span>
+            <h3>Dubaï → Bénin</h3><p>Des options aériennes ou maritimes pour l’électronique, la mode et les pièces détachées.</p>
+            <div class="tag-list"><span class="tag">Aérien</span><span class="tag">Maritime</span><span class="tag">Hub régional</span></div>
+            <a class="card-link" href="corridors.html#dubai">Découvrir le corridor <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+          </article>
+          <article class="card corridor-card">
+            <span class="country-flag" aria-hidden="true">🇹🇷</span><span class="card-kicker">Europe / Asie</span>
+            <h3>Turquie → Bénin</h3><p>Une organisation adaptée au textile, au mobilier et aux matériaux de construction.</p>
+            <div class="tag-list"><span class="tag">Istanbul</span><span class="tag">Textile</span><span class="tag">Mobilier</span></div>
+            <a class="card-link" href="corridors.html#turquie">Découvrir le corridor <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+          </article>
+        </div>
+        <a class="card-link" href="corridors.html">Voir les corridors et informations d’importation <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Une offre structurée</p>
+          <h2>Des repères simples, <span>un réseau international.</span></h2>
+          <p>Des informations concrètes sur notre périmètre, sans chiffres de performance non vérifiés.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card metric-card"><strong>3</strong><h3>Corridors d’importation</h3><p>Chine, Dubaï (Émirats Arabes Unis) et Turquie, avec livraison au Bénin et dans toute l’Afrique.</p></article>
+          <article class="card metric-card"><strong>2</strong><h3>Modes de transport</h3><p>Fret maritime et aérien, à sélectionner selon votre marchandise.</p></article>
+          <article class="card metric-card"><strong>B2B · B2C</strong><h3>Un accompagnement adapté</h3><p>Commerçants, entreprises et particuliers peuvent présenter leur besoin.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Une offre de bout en bout</p>
+          <h2 class="content-heading">La logistique, <span>sans détour.</span></h2>
+          <p>Fret, groupage, transit et livraison au Bénin ou dans tout autre pays d’Afrique : choisissez les services utiles à votre activité, avec des étapes expliquées avant le départ.</p>
+          <ul class="check-list">
+            <li><i data-lucide="check" aria-hidden="true"></i> Fret maritime LCL et FCL, ou fret aérien</li>
+            <li><i data-lucide="check" aria-hidden="true"></i> Contrôle et regroupement de colis</li>
+            <li><i data-lucide="check" aria-hidden="true"></i> Assistance fournisseur et livraison dans toute l’Afrique</li>
+          </ul>
+          <a class="button button-orange" href="services.html" style="margin-top:24px">Explorer nos services <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="image-panel">
+          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Marchandises préparées dans un entrepôt logistique" loading="lazy">
+          <span class="image-caption">De la réception chez le fournisseur à l’arrivée au Bénin</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Comparer les options</p>
+          <h2>Choisir entre <span>air et mer.</span></h2>
+          <p>Le coût et la faisabilité sont confirmés après étude des dimensions, du poids, du contenu et du calendrier.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card service-card"><span class="icon-tile"><i data-lucide="ship"></i></span><h3>Fret maritime</h3><p>Groupage LCL ou conteneur FCL selon le volume et les conditions du corridor.</p><a class="card-link" href="services.html">Voir le service maritime <i data-lucide="arrow-right"></i></a></article>
+          <article class="card service-card"><span class="icon-tile"><i data-lucide="plane"></i></span><h3>Fret aérien</h3><p>Une option pour les marchandises acceptées par le transporteur et compatibles avec ses limites.</p><a class="card-link" href="services.html">Voir le service aérien <i data-lucide="arrow-right"></i></a></article>
+          <article class="card service-card"><span class="icon-tile"><i data-lucide="clipboard-check"></i></span><h3>Transit &amp; remise</h3><p>Formalités, réception à Cotonou et livraison au Bénin ou dans tout autre pays d’Afrique.</p><a class="card-link" href="services.html">Explorer les services <i data-lucide="arrow-right"></i></a></article>
+        </div>
+        <div class="table-wrap" style="margin-top:24px">
+          <table class="comparison-table">
+            <thead><tr><th>Option</th><th>Repère de calcul</th><th>À considérer</th></tr></thead>
+            <tbody>
+              <tr><td>Maritime</td><td>Volume (CBM) et/ou poids selon le tarif</td><td>Adapté aux lots compatibles avec le groupage ou un conteneur dédié ; planning confirmé au devis.</td></tr>
+              <tr><td>Aérien</td><td>Poids réel comparé au poids volumétrique</td><td>Dimensions, nature du produit, limites transporteur et calendrier influencent l’acceptation.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Exemples illustratifs</p>
+          <h2>Des articles concrets, <span>une préparation adaptée.</span></h2>
+          <p>Ces catégories illustrent les informations de préparation à réunir. Elles ne constituent ni des témoignages ni des références clients, et leur acceptation doit être confirmée avant expédition.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card service-card"><img class="product-example-image" src="assets/images/exemple-parfumerie.jpeg" alt="Coffret de miniatures de parfum présenté ouvert." loading="lazy" decoding="async"><span class="icon-tile"><i data-lucide="flask-conical"></i></span><h3>Parfumerie &amp; coffrets</h3><p>Pour les miniatures et flacons, vérifier les règles du transporteur concernant les liquides et le fret aérien. Prévoir un calage individuel anti-casse.</p></article>
+          <article class="card service-card"><img class="product-example-image" src="assets/images/exemple-maroquinerie.jpeg" alt="Ensemble de sacs et petite maroquinerie de couleur grise." loading="lazy" decoding="async"><span class="icon-tile"><i data-lucide="briefcase"></i></span><h3>Maroquinerie &amp; sacs</h3><p>Choisir un conditionnement qui maintient la forme et protège ferrures et finitions; renforcer les colis contre l’écrasement.</p></article>
+          <article class="card service-card"><img class="product-example-image" src="assets/images/exemple-textile.jpeg" alt="Pull en maille illustré, exemple de vêtement à préparer pour un envoi." loading="lazy" decoding="async"><span class="icon-tile"><i data-lucide="shirt"></i></span><h3>Textile &amp; prêt-à-porter</h3><p>Pulls, jeans et autres vêtements peuvent être regroupés depuis plusieurs fournisseurs avec une liste de colisage détaillée par colis.</p></article>
+          <article class="card service-card"><img class="product-example-image" src="assets/images/exemple-montre.jpeg" alt="Montre-bracelet numérique, exemple d’accessoire à déclarer précisément." loading="lazy" decoding="async"><span class="icon-tile"><i data-lucide="watch"></i></span><h3>Montres &amp; accessoires</h3><p>Déclarer précisément la nature, la quantité et la valeur; sécuriser chaque pièce dans un emballage adapté.</p></article>
+          <article class="card service-card"><img class="product-example-image" src="assets/images/exemple-bagagerie-motorisee.jpeg" alt="Valise à roues avec commande de déplacement intégrée, exemple de bagagerie motorisée." loading="lazy" decoding="async"><span class="icon-tile"><i data-lucide="battery-charging"></i></span><h3>Bagagerie motorisée</h3><p>Pour une valise-trottinette 30 L avec batterie amovible, la faisabilité dépend de la validation du transporteur, notamment pour les batteries lithium.</p></article>
+        </div>
+        <p class="callout" style="margin-top:18px"><strong>Avant l’envoi :</strong> communiquez les caractéristiques exactes. Pour une batterie, transmettez notamment sa technologie, sa capacité en Wh et son caractère amovible; aucune acceptation n’est présumée avant confirmation du transporteur.</p>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Une méthode claire</p>
+          <h2>Quatre étapes, <span>un suivi lisible.</span></h2>
+          <p>Chaque expédition est préparée avec vous et selon les caractéristiques de la marchandise.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card service-card"><span class="icon-tile"><i data-lucide="package-check"></i></span><span class="card-kicker">Étape 01</span><h3>Réception</h3><p>Votre fournisseur remet les marchandises à l’entrepôt de départ convenu.</p></article>
+          <article class="card service-card"><span class="icon-tile"><i data-lucide="ship"></i></span><span class="card-kicker">Étape 02</span><h3>Expédition</h3><p>Le fret maritime ou aérien est organisé selon l’option validée ensemble.</p></article>
+          <article class="card service-card"><span class="icon-tile"><i data-lucide="map-pin-check"></i></span><span class="card-kicker">Étapes 03 &amp; 04</span><h3>Transit et remise</h3><p>Formalités, réception à Cotonou, retrait en agence ou livraison convenue.</p></article>
+        </div>
+        <a class="card-link" href="processus.html">Voir le déroulement complet et le calcul volume / poids <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-band-inner">
+        <div><h2>Un départ à organiser ?</h2><p>Partagez votre besoin et recevez un devis adapté à votre marchandise.</p></div>
+        <a class="button button-white" href="devis.html">Demander un devis <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><img class="brand-icon" src="assets/images/omnitrade-globe-mark.png" alt=""><span class="brand-name">OmniTrade <span>Global</span></span></a>
+        <p>Transport international depuis la Chine, Dubaï et la Turquie vers le Bénin et tous les pays d’Afrique.</p>
+        <a class="footer-links" href="https://wa.me/2290154408539" data-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+      </div>
+      <div class="footer-links"><h2>Navigation</h2><a href="index.html">Accueil</a><a href="corridors.html">Nos corridors</a><a href="services.html">Services</a><a href="processus.html">Comment ça marche</a></div>
+      <div class="footer-links"><h2>Informations</h2><a href="devis.html">Demander un devis</a><a href="mentions-legales.html">Mentions légales &amp; confidentialité</a></div>
+      <div class="footer-contact"><h2>Contact à Cotonou</h2><p><i data-lucide="map-pin" aria-hidden="true"></i><span>Cotonou, Bénin<br><small>Adresse de l’agence à compléter</small></span></p><p><i data-lucide="phone" aria-hidden="true"></i><a href="tel:+2290154408539">+229 01 54 40 85 39</a></p><p><i data-lucide="mail" aria-hidden="true"></i><a href="mailto:contact@omnitradeglobal.bj">contact@omnitradeglobal.bj</a></p></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 OmniTrade Global. Tous droits réservés.</span><span>Basés à Cotonou · Livraison dans tous les pays d’Afrique</span></div>
+  </footer>
+  <a class="whatsapp-float" href="https://wa.me/2290154408539" data-whatsapp aria-label="Contacter OmniTrade Global sur WhatsApp" target="_blank" rel="noopener noreferrer"><i data-lucide="message-circle" aria-hidden="true"></i><span>WhatsApp OmniTrade</span></a>
+</body>
+</html>

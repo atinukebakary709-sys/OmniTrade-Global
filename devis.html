@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0B2545">
+  <meta name="description" content="Demandez un devis pour vos expéditions depuis la Chine, Dubaï ou la Turquie vers le Bénin et tous les pays d’Afrique.">
+  <title>Demander un devis | OmniTrade Global</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script><script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="OmniTrade Global, accueil"><img class="brand-icon" src="assets/images/omnitrade-globe-mark.png" alt=""><span class="brand-name">OmniTrade <span>Global</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="navigation" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="corridors.html">Nos corridors</a><a href="services.html">Services</a><a href="processus.html">Comment ça marche</a><a href="devis.html" aria-current="page">Contact</a><a class="button button-small button-orange nav-cta" href="devis.html">Demander un devis <i data-lucide="arrow-up-right"></i></a></nav>
+  </div></header>
+  <main id="contenu">
+    <section class="hero page-hero" style="--hero-photo: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&amp;fit=crop&amp;w=1700&amp;q=85')">
+      <div class="container"><nav class="breadcrumb" aria-label="Fil d’Ariane"><a href="index.html">Accueil</a><span aria-hidden="true">/</span><span aria-current="page">Demander un devis</span></nav>
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> Votre demande d’expédition</p>
+        <h1>Parlons de votre <span>prochain envoi.</span></h1>
+        <p class="hero-lead">Donnez-nous les premières informations sur vos marchandises. Nous pourrons examiner le corridor, le mode de fret et les étapes à prévoir.</p>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Demande de devis</p>
+          <h2 class="content-heading">Quelques détails pour <span>bien vous orienter.</span></h2>
+          <p>Nous livrons au Bénin et dans tous les pays d’Afrique. Précisez votre ville et pays de destination ; si vous ne connaissez pas encore le poids ou les dimensions, indiquez une estimation ou laissez ces champs vides.</p>
+          <div class="contact-card">
+            <div class="contact-row"><i data-lucide="map-pin"></i><div><strong>OmniTrade Global</strong>Cotonou, Bénin<small>Adresse de l’agence à compléter avant publication</small></div></div>
+            <div class="contact-row"><i data-lucide="map-pin"></i><div><strong>Porto-Novo</strong>Prise en charge à confirmer<small>Adresse et disponibilité à préciser avec l’équipe</small></div></div>
+            <div class="contact-row"><i data-lucide="phone"></i><div><strong>Téléphone / WhatsApp</strong><a href="tel:+2290154408539">+229 01 54 40 85 39</a><small>Appels et messages WhatsApp</small></div></div>
+            <div class="contact-row"><i data-lucide="mail"></i><div><strong>Email professionnel</strong><a href="mailto:contact@omnitradeglobal.bj">contact@omnitradeglobal.bj</a></div></div>
+            <div class="contact-row"><i data-lucide="clock-3"></i><div><strong>Horaires d’ouverture</strong><span>À confirmer avant publication</span><small>Remplacer par les horaires réels de l’entreprise</small></div></div>
+          </div>
+          <p class="callout" style="margin-top:16px"><strong>Protection des données :</strong> par défaut, le bouton prépare un message WhatsApp et ne transmet rien automatiquement. Un envoi web nécessite la configuration d’un endpoint Formspree ou d’un autre service.</p>
+        </div>
+        <form class="card calculator" id="quote-form" novalidate>
+          <h2 style="margin:0 0 5px;color:var(--navy);font-size:21px">Votre demande</h2>
+          <p class="required-note">Les champs marqués * sont obligatoires.</p>
+          <div class="form-grid">
+            <label class="field">Nom complet *<input type="text" name="name" autocomplete="name" minlength="2" required placeholder="Votre nom et prénom"></label>
+            <label class="field">Téléphone / WhatsApp *<input type="tel" name="phone" autocomplete="tel" inputmode="tel" pattern="\+?[0-9][0-9 .\-]{6,18}" title="Saisissez un numéro avec indicatif si nécessaire." required placeholder="+229 00 00 00 00"></label>
+            <label class="field">Corridor / pays d’origine *<select name="origin" required><option value="" selected disabled>Choisir un corridor</option><option>Chine</option><option>Dubaï (Émirats Arabes Unis)</option><option>Turquie</option></select></label>
+            <label class="field">Ville / pays de destination *<input type="text" name="destination" minlength="2" required placeholder="Ex. Cotonou, Bénin ou Abidjan, Côte d’Ivoire"></label>
+            <label class="field">Type de fret *<select name="freight" required><option value="" selected disabled>Choisir un mode</option><option>Maritime — groupage LCL</option><option>Maritime — conteneur FCL</option><option>Aérien</option><option>À conseiller</option></select></label>
+            <label class="field">Nature de la marchandise *<input type="text" name="goods" minlength="2" required placeholder="Ex. textile, mobilier, pièces"></label>
+            <label class="field">Poids ou volume estimé<input type="text" name="estimate" placeholder="Ex. 120 kg ou 2 m³"></label>
+            <label class="field">Email<input type="email" name="email" autocomplete="email" placeholder="vous@exemple.com"></label>
+            <label class="field">Besoin sourcing / achat<select name="support"><option value="" selected>Choisir si nécessaire</option><option>Aucun besoin particulier</option><option>Recherche ou vérification fournisseur</option><option>Assistance à l’achat</option><option>Coordination d’un paiement à étudier</option></select></label>
+            <label class="field field-full">Dimensions ou détails utiles<input type="text" name="dimensions" placeholder="Nombre de colis, L × l × h, adresse fournisseur…"></label>
+            <label class="field field-full">Votre message<textarea name="message" rows="4" placeholder="Précisez votre besoin, le délai souhaité ou vos questions."></textarea></label>
+          </div>
+          <p class="form-note"><i data-lucide="shield-check"></i><span>Vos informations seront ajoutées au message que vous choisirez d’envoyer. Consultez notre <a href="mentions-legales.html">politique de confidentialité</a>.</span></p>
+          <button class="button button-orange" type="submit">Préparer ma demande sur WhatsApp <i data-lucide="arrow-up-right"></i></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <noscript><p class="callout">Activez JavaScript ou écrivez-nous à <a href="mailto:contact@omnitradeglobal.bj">contact@omnitradeglobal.bj</a>.</p></noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid">
+    <div class="footer-brand"><a class="brand" href="index.html"><img class="brand-icon" src="assets/images/omnitrade-globe-mark.png" alt=""><span class="brand-name">OmniTrade <span>Global</span></span></a><p>Transport international depuis la Chine, Dubaï et la Turquie vers le Bénin et tous les pays d’Afrique.</p><a class="footer-links" href="https://wa.me/2290154408539" data-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp <i data-lucide="arrow-up-right"></i></a></div>
+    <div class="footer-links"><h2>Navigation</h2><a href="index.html">Accueil</a><a href="corridors.html">Nos corridors</a><a href="services.html">Services</a><a href="processus.html">Comment ça marche</a></div>
+    <div class="footer-links"><h2>Informations</h2><a href="devis.html">Demander un devis</a><a href="mentions-legales.html">Mentions légales &amp; confidentialité</a></div>
+    <div class="footer-contact"><h2>Contact à Cotonou</h2><p><i data-lucide="map-pin"></i><span>Cotonou, Bénin<br><small>Adresse de l’agence à compléter</small></span></p><p><i data-lucide="phone"></i><a href="tel:+2290154408539">+229 01 54 40 85 39</a></p><p><i data-lucide="mail"></i><a href="mailto:contact@omnitradeglobal.bj">contact@omnitradeglobal.bj</a></p></div>
+  </div><div class="container footer-bottom"><span>© 2026 OmniTrade Global. Tous droits réservés.</span><span>Basés à Cotonou · Livraison dans tous les pays d’Afrique</span></div></footer>
+  <a class="whatsapp-float" href="https://wa.me/2290154408539" data-whatsapp aria-label="Contacter OmniTrade Global sur WhatsApp" target="_blank" rel="noopener noreferrer"><i data-lucide="message-circle"></i><span>WhatsApp OmniTrade</span></a>
+</body>
+</html>
